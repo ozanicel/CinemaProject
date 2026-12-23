@@ -46,7 +46,7 @@ public abstract class Ticket implements Billable {
         this.seatNumber = validateText(seatNumber, "Seat number");
     }
     
- // Fiyat NaN/Infinity olamaz ve 0'dan büyük olmalıdır.
+    // Fiyat NaN/Infinity olamaz ve 0'dan büyük olmalıdır.
     public void setBasePrice(double basePrice) throws InvalidTicketException {
     	if(Double.isNaN(basePrice) || Double.isInfinite(basePrice) || basePrice <=0) {
     		throw new InvalidTicketException("Base price must be a positive number.");
@@ -54,7 +54,8 @@ public abstract class Ticket implements Billable {
     	this.basePrice = basePrice;
     }
     
- // Private alanları dışarıdan sadece OKUMAK için getter'lar (R1: Encapsulation)
+    
+    // Private alanları dışarıdan sadece OKUMAK için getter'lar (R1: Encapsulation)
     public String getTicketId() {
         return ticketId;
     }

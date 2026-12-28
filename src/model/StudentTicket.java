@@ -35,7 +35,7 @@ public class StudentTicket extends Ticket {
 	@Override
 	public double calculatePrice() {
 		double discounted = getBasePrice() * 0.60;
-		if(getBasePrice()>50) {
+		if(getBasePrice()>150) {
 			discounted -=10.0;
 		}
 		return discounted;

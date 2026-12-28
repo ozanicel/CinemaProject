@@ -111,7 +111,7 @@ public class TicketTab extends Tab implements DataChangeListener{
         
         ticketTable.getColumns().addAll(idCol, movieCol, seatCol, typeCol, priceCol);
         ticketTable.setItems(ticketList);
-        ticketTable.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY_FLEX_LAST_COLUMN);
+        ticketTable.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY);
 	}
 	
 	private void updateTotal() {
@@ -219,9 +219,4 @@ public class TicketTab extends Tab implements DataChangeListener{
         studentIdField.clear();
         glassesCheckBox.setSelected(false);
     }
-	
-	
-	
-	
-
 }

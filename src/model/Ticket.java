@@ -19,15 +19,15 @@ public abstract class Ticket implements Billable {
  // throw -> burada geçersiz bir şey var, hata fırlat! der ve GUI de hatayı yakalayıp kullanıcıya alert penceresi açar
     private String validateText(String value, String fieldName) throws InvalidTicketException {
     	if (value == null || value.trim().isEmpty()) {
-    		throw  new InvalidTicketException(fieldName + "cannot be empty.");
+    		throw  new InvalidTicketException(fieldName + " cannot be empty.");
     }
     String trimmed = value.trim(); // value.trim() şu işe yarar : kullanıcı "  Ozan   "   yazarsa "Ozan" yapar.
     
     if(trimmed.contains(";")) {
-    	throw new InvalidTicketException(fieldName +"cannot contain ';'.");
+    	throw new InvalidTicketException(fieldName +" cannot contain ';'.");
     }
     if (trimmed.length()>50) {
-    	throw new InvalidTicketException(fieldName + "cannot exceed 50 characters.");
+    	throw new InvalidTicketException(fieldName + " cannot exceed 50 characters.");
     }
     return trimmed;
     }

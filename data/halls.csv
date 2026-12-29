@@ -1,5 +1,5 @@
 REGULAR;H1;Hall 1;50;0;true
-REGULAR;H2;Hall 2;50;0;true
+REGULAR;H2;Hall 2;50;5;true
 REGULAR;H3;Hall 3;50;0;true
 REGULAR;H4;Hall 4;50;0;true
-VIP;V1;VIP Hall;30;0;true
+VIP;V1;VIP Hall;30;2;true

@@ -19,7 +19,6 @@ public abstract class Snack implements Billable {
     	
     }
     
-    //protected = alt sınıflarda mesela popcornun size alanı kullanabilsin diye
     protected static String validateText(String value, String fieldName) throws InvalidSnackException {
     	
     	if(value == null || value.trim().isEmpty()) {

@@ -27,11 +27,12 @@ public class MainApp extends Application {
         tabPane.getTabs().add(new SnackTab());
         tabPane.getTabs().add(new TicketTab());
 
+        Scene scene = new Scene(tabPane, 950, 650);
+        scene.getStylesheets().add(getClass().getResource("style.css").toExternalForm());
         // Pencere kapanırken tüm verileri kaydet
         primaryStage.setOnCloseRequest(e -> saveData(store));
-
         primaryStage.setTitle("Cinema Management System");
-        primaryStage.setScene(new Scene(tabPane, 950, 650));
+        primaryStage.setScene(scene);
         primaryStage.show();
     }
 

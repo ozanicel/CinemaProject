@@ -43,6 +43,7 @@ public class MainApp extends Application {
         primaryStage.setOnCloseRequest(e -> saveData(store));
 
         Scene scene = new Scene(tabPane, 950, 650);
+        scene.getStylesheets().add(getClass().getResource("style.css").toExternalForm());
         primaryStage.setTitle("Cinema Management System");
         primaryStage.setScene(scene);
         primaryStage.show();

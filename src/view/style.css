@@ -1,0 +1,120 @@
+/* @author Kadir Efe Bulut */
+
+.root {
+    bg: #010618;          /* arka plan */
+    bg-dark: #01030d;     /* sekme ve tablo basligi */
+    bg-light: #0d1428;    /* kutular */
+    line: #222b44;          /* cizgiler */
+    cream: #f1e9d8;         /* yazilar */
+    cream-soft: #9b9a94;    /* ipucu yazilari */
+    table-bg: #010513;      /* tablonun ici */
+
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: bg;
+    -fx-base: bg-light;
+    -fx-accent: cream;
+    -fx-focus-color: cream;
+    -fx-faint-focus-color: transparent;
+}
+
+.label, .check-box {
+    -fx-text-fill: cream;
+}
+
+/* Sekmeler */
+.tab-pane .tab-header-background {
+    -fx-background-color: bg-dark;
+}
+.tab-pane .tab {
+    -fx-background-color: transparent;
+    -fx-padding: 8 20;
+    -fx-border-color: transparent;
+    -fx-border-width: 0 0 2 0;
+}
+.tab-pane .tab:selected {
+    -fx-border-color: cream;
+}
+.tab-pane .tab .focus-indicator {
+    -fx-border-color: transparent;
+}
+
+/* Yazi kutulari ve acilir listeler */
+.text-field, .combo-box {
+    -fx-background-color: bg-light;
+    -fx-border-color: line;
+    -fx-border-radius: 3;
+    -fx-background-radius: 3;
+    -fx-text-fill: cream;
+    -fx-prompt-text-fill: cream-soft;
+}
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: cream;
+}
+.combo-box .list-cell {
+    -fx-text-fill: cream;
+    -fx-background-color: transparent;
+}
+.combo-box-popup .list-view {
+    -fx-background-color: bg-light;
+}
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: line;
+}
+.check-box .box {
+    -fx-background-color: bg-light;
+    -fx-border-color: line;
+    -fx-border-radius: 2;
+}
+.check-box:selected .mark {
+    -fx-background-color: cream;
+}
+
+/* Butonlar: cok ince cerceveli, yari saydam cam gorunumu */
+.button {
+    -fx-background-color: rgba(255, 255, 255, 0.11);
+    -fx-background-insets: 0;
+    -fx-background-radius: 8;
+    -fx-border-color: rgba(241, 233, 216, 0.30);
+    -fx-border-width: 0.5;
+    -fx-border-radius: 8;
+    -fx-text-fill: cream;
+    -fx-padding: 8 20;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.19);
+}
+.button:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.26);
+}
+
+/* Tablo */
+.table-view {
+    -fx-background-color: table-bg;
+    -fx-border-color: line;
+}
+.table-view .column-header-background,
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: bg-dark;
+}
+.table-view .column-header {
+    -fx-border-color: transparent transparent line transparent;
+}
+.table-row-cell {
+    -fx-background-color: table-bg;
+    -fx-border-color: transparent transparent line transparent;
+}
+.table-cell {
+    -fx-text-fill: cream;
+    -fx-border-color: transparent;
+}
+.table-row-cell:selected {
+    -fx-background-color: #1a2547;
+}
+.table-view .placeholder .label {
+    -fx-text-fill: cream-soft;
+}
+
+

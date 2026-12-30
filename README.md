@@ -13,6 +13,9 @@ A JavaFX desktop application for managing a cinema's movies, halls, snack sales 
 | 22404025 | Aarish Ahmed | Movie | `MainApp` |
 | 22412226 | Ulughbek Dustov | Hall | `FileManager`, sample data |
 
+### UML Diagram
+<img width="6591" height="3187" alt="CinemaProject_UML" src="https://github.com/user-attachments/assets/80f385c0-74b4-4409-bbbf-18ef35fc48cf" />
+
 The team parts are shared by the whole team. The table lists the main contributor to each.
 
 ### Kadir Efe Bulut: Snacks
@@ -99,3 +102,5 @@ Values are separated by `;`. A missing file gives an empty list, and an invalid 
 ## Extra
 
 Custom CSS theme in `view/style.css`, applied to all four tabs.
+
+

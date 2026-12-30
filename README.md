@@ -10,7 +10,7 @@ A JavaFX desktop application for managing a cinema's movies, halls, snack sales 
 |---|---|---|---|
 | 22403551 | Kadir Efe Bulut | Snack | `Billable`, CSS theme, README |
 | 22315117 | Ozan İçel | Ticket | `DataStore`, `DataChangeListener` |
-| 22404025 | Aarish Ahmed | Movie | `MainApp` |
+| 22404025 | Aarish Ahmed | Movie | `MainApp` UML diagram|
 | 22412226 | Ulughbek Dustov | Hall | `FileManager`, sample data |
 
 ### UML Diagram
